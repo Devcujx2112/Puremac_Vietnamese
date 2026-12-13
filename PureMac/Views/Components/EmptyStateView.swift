@@ -20,7 +20,6 @@ struct EmptyStateView: View {
 
     var body: some View {
         VStack(spacing: Metrics.m) {
-            Spacer()
             ZStack {
                 Circle()
                     .fill((tint ?? Brand.violet).opacity(0.14))
@@ -45,7 +44,6 @@ struct EmptyStateView: View {
                     .buttonStyle(BrandProminentButtonStyle())
                     .padding(.top, Metrics.s)
             }
-            Spacer()
         }
         .padding(Metrics.xl)
         .frame(maxWidth: .infinity, maxHeight: .infinity)

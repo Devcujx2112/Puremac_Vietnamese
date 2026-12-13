@@ -12,7 +12,7 @@ struct MainWindow: View {
     @State private var showsToolSwitcher = false
     @State private var toolDestination: AppSection?
     @State private var returnFocus: ToolReturnFocus?
-    @State private var columnVisibility: NavigationSplitViewVisibility = .all
+    @State private var sidebarVisible = true
     @State private var cleanupExpanded = false
     @State private var advancedToolsExpanded = false
     @State private var careExpanded = true
@@ -41,10 +41,13 @@ struct MainWindow: View {
     ].filter(CleaningCategory.scannable.contains)
 
     var body: some View {
-        NavigationSplitView(columnVisibility: $columnVisibility) {
-            sidebar
-                .navigationSplitViewColumnWidth(min: 212, ideal: 228, max: 288)
-        } detail: {
+        HStack(spacing: 0) {
+            if sidebarVisible {
+                sidebar
+                    .frame(width: 228)
+                    .background(Color(nsColor: .windowBackgroundColor))
+                Divider()
+            }
             detailContainer
         }
         .frame(minWidth: 960, minHeight: 640)
@@ -115,6 +118,7 @@ struct MainWindow: View {
     }
 
     private var sidebar: some View {
+        VStack(spacing: 0) {
         List(selection: Binding(
             get: { selectedSection },
             set: { section in
@@ -180,8 +184,7 @@ struct MainWindow: View {
                 }
             }
         }
-        .safeAreaInset(edge: .bottom) {
-            sidebarFooter
+        sidebarFooter
         }
     }
 
@@ -196,9 +199,6 @@ struct MainWindow: View {
             Label(title, systemImage: symbol)
                 .symbolRenderingMode(.monochrome)
                 .foregroundStyle(.primary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .contentShape(Rectangle())
-                .onTapGesture { expanded.wrappedValue.toggle() }
         }
     }
 
@@ -372,15 +372,15 @@ struct MainWindow: View {
 
     @ViewBuilder
     private var detailContainer: some View {
-        VStack(spacing: 0) {
-            if selectedSection != .settings && selectedSection != .cleaning(.smartScan) && !appState.hasFullDiskAccess && !appState.fdaBannerDismissed {
-                accessBanner
-                    .transition(motionEnabled ? .move(edge: .top).combined(with: .opacity) : .identity)
+        detailView
+            .id(selectedSection)
+            .transition(motionEnabled ? .opacity.combined(with: .offset(y: 6)) : .identity)
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if selectedSection != .settings && selectedSection != .cleaning(.smartScan) && !appState.hasFullDiskAccess && !appState.fdaBannerDismissed {
+                    accessBanner
+                        .transition(motionEnabled ? .move(edge: .top).combined(with: .opacity) : .identity)
+                }
             }
-            detailView
-                .id(selectedSection)
-                .transition(motionEnabled ? .opacity.combined(with: .offset(y: 6)) : .identity)
-        }
         .animation(motionEnabled ? .easeOut(duration: 0.18) : nil, value: selectedSection)
         .animation(motionEnabled ? MotionTokens.gentle : nil, value: appState.fdaBannerDismissed)
         .animation(motionEnabled ? MotionTokens.gentle : nil, value: appState.hasFullDiskAccess)
@@ -394,6 +394,16 @@ struct MainWindow: View {
                 .keyboardShortcut("k", modifiers: .command)
                 .help(Text(verbatim: "\(String(localized: "Find a Tool")) (⌘K)"))
                 .accessibilityIdentifier("toolbar.toolSwitcher")
+            }
+            ToolbarItem(placement: .navigation) {
+                Button {
+                    withAnimation(motionEnabled ? MotionTokens.gentle : nil) {
+                        sidebarVisible.toggle()
+                    }
+                } label: {
+                    Label("Toggle Sidebar", systemImage: "sidebar.leading")
+                }
+                .help("Toggle Sidebar")
             }
             ToolbarItem(placement: .navigation) {
                 if !navigationHistory.isEmpty {
