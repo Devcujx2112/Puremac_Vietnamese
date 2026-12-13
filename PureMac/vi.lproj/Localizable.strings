@@ -1066,7 +1066,7 @@
 "binary is outside the app bundle" = "tệp nhị phân nằm ngoài gói ứng dụng";
 
 "Rust Targets" = "Thư mục target Rust";
-"Node Modules" = "Node Modules";
+"Node Modules" = "Thư mục Node Modules";
 "Rust project target folders, cleaned with cargo clean" = "Thư mục target của dự án Rust, dọn bằng cargo clean";
 "node_modules folders in your projects" = "Thư mục node_modules trong dự án của bạn";
 "Select All Copies" = "Chọn tất cả bản sao";

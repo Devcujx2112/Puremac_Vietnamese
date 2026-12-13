@@ -42,6 +42,9 @@ So với bản gốc [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
 ### Giao diện mới
 - **Phong cách thương hiệu:** bảng màu tím–xanh (`Brand`) dùng cho nút chính, thẻ tổng quan và các điểm nhấn. Nút "Quét Mac này" và các nút hành động chính dùng gradient.
 - **Thanh bên:** mỗi mục có icon nền màu theo nhóm (cam cho dọn dẹp, xanh lá cho bảo vệ và hiệu năng, xanh dương cho ứng dụng, tím cho công cụ dung lượng).
+- **Ẩn/hiện thanh bên:** nút **Toggle Sidebar** trên thanh công cụ. Khi ẩn, nội dung chiếm toàn bộ cửa sổ.
+- **Sửa lệch giao diện khi chọn mục thanh bên:** bố cục chuyển từ `NavigationSplitView` sang bố cục `HStack` (thanh bên + khung nội dung). Trước đây chọn một số mục cuối (ví dụ "Bộ nhớ đệm người dùng", "Thư mục Node Modules") làm cả cửa sổ bị đẩy lên dưới thanh tiêu đề. Đã kiểm tra lại các mục này.
+- **Nhóm thu gọn:** nhóm **Dọn dẹp** và **Dọn dẹp lập trình** bấm được để mở/đóng. Lỗi bấm hai lần khiến nhóm mở rồi đóng ngay đã được sửa.
 - **Thẻ nội dung:** các khối thông tin trên trang tính năng là thẻ bo góc có viền mờ, thay cho các dải ngăn bằng đường kẻ.
 - **Tiêu đề trang thống nhất** (`PageHeader`, font `pageTitle`) trên các trang tính năng.
 - **Trạng thái trống** có biểu tượng trong vòng tròn và nút hành động rõ ràng; **nhãn trạng thái** dạng viên (capsule).
@@ -58,7 +61,8 @@ So với bản gốc [momenbasel/PureMac](https://github.com/momenbasel/PureMac)
 - Thuật ngữ thống nhất, ví dụ "Tệp còn sót" cho mục orphan files.
 
 ### Ghi chú
-- Các thay đổi giao diện đang được áp dụng dần. Một số trang vẫn còn chuỗi tiếng Anh, ví dụ trang Tính năng của Apple, và phần Dọn dẹp chi tiết còn lệch đầu trang.
+- Các thay đổi giao diện đang được áp dụng dần. Một số trang vẫn còn chuỗi tiếng Anh, ví dụ trang Tính năng của Apple (nội dung từng tính năng và tiêu đề tab "Features").
+- Bố cục thanh bên mới chưa được kiểm tra đầy đủ trên mọi tab; báo lại nếu thấy trang nào lệch.
 - Chức năng gốc (quét, dọn, gỡ cài đặt, kiểm tra bảo vệ, cập nhật Homebrew…) giữ nguyên logic. Các thay đổi chủ yếu nằm ở lớp giao diện.
 
 ## Cài đặt
@@ -87,7 +91,7 @@ xcodebuild -project PureMac.xcodeproj -scheme PureMac -destination 'platform=mac
 
 ## Các chức năng
 
-Thanh bên chia thành ba nhóm: **Chăm sóc**, **Ứng dụng** và **Công cụ**. Nhấn **⌘K** để tìm nhanh một công cụ.
+Thanh bên chia thành ba nhóm: **Chăm sóc**, **Ứng dụng** và **Công cụ**. Nhóm **Dọn dẹp** và **Dọn dẹp lập trình** nằm trong **Công cụ** và có thể thu gọn. Nhấn **⌘K** để tìm nhanh một công cụ, hoặc nút **Toggle Sidebar** trên thanh công cụ để ẩn/hiện thanh bên.
 
 ### 1. Tổng quan
 

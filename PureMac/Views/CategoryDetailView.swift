@@ -83,7 +83,7 @@ struct CategoryDetailView: View {
             } else if result != nil {
                 EmptyStateView("No files found", systemImage: "checkmark.circle", description: appState.hasFullDiskAccess ? "There are no cleanup items in this category." : "Some protected locations are unavailable. Full Disk Access allows a more complete scan.", tint: .accentColor)
             } else if !appState.scanState.isActive {
-                EmptyStateView("See what is taking up space", systemImage: category.icon, description: "Scan first, then review the exact files before removing anything.", action: { appState.scanSingleCategory(category) }, actionLabel: "Scan this category", tint: .accentColor)
+                EmptyStateView("See what is taking up space", systemImage: category.icon, description: "Scan first, then review the exact files before removing anything.", tint: .accentColor)
             } else {
                 Spacer()
             }
