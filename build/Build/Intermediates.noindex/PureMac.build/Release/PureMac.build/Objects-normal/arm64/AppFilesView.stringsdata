@@ -1,0 +1,120 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Apps/AppFilesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "No additional files found for %@.",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Related Files",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning for related files...",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking %lld locations...",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld selected",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 242
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select All",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 271
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deselect All",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 273
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review Selected Files",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 286
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 360
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review this file",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 367
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 355
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review this file",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 362
+        }
+      }
+    ]
+  },
+  "version": 1
+}

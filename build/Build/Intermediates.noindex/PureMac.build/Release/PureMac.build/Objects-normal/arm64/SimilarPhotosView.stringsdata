@@ -1,0 +1,360 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/SimilarPhotosView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Choose a photo folder",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac compares local image thumbnails without changing your photos.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan Photos",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Similar Photos",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 127
+        }
+      },
+      {
+        "comment": "",
+        "key": "No photos were changed. You can scan the folder again at any time.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "Photos could not be compared",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan stopped",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 205
+        }
+      },
+      {
+        "comment": "",
+        "key": "Similar Photos",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find visually related shots in a folder and review them side by side.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Folder",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Another Folder",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 175
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose a folder of photos",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Compare local photos by appearance and review likely matches side by side. Photos are never uploaded or deleted.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "Up to 500 photos and 10,000 directory entries per scan. Symbolic links, packages, hidden files, and cloud-only items are skipped.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 222
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 247
+        }
+      },
+      {
+        "comment": "",
+        "key": "Building visual signatures",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 285
+        }
+      },
+      {
+        "comment": "",
+        "key": "Grouping similar shots",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 287
+        }
+      },
+      {
+        "comment": "",
+        "key": "Finding local photos",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 283
+        }
+      },
+      {
+        "comment": "",
+        "key": "Preparing visual comparison",
+        "location": {
+          "startingColumn": 97,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld items",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld photos",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld compared",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 270
+        }
+      },
+      {
+        "comment": "",
+        "key": "Suggested groups",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 322
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review the groups before acting",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 299
+        }
+      },
+      {
+        "comment": "",
+        "key": "Similarity is a visual estimate, not proof that two files are identical. Use Show in Finder to compare originals at full quality.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 301
+        }
+      },
+      {
+        "comment": "",
+        "key": "No similar groups found",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 313
+        }
+      },
+      {
+        "comment": "",
+        "key": "The analyzed photos did not meet PureMac's visual similarity threshold.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 315
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sample limit reached",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 357
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "similar group",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 337
+        }
+      },
+      {
+        "comment": "",
+        "key": "similar groups",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 337
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld analyzed · %lld matched",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 346
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ in matched photos · %lld skipped",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 348
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan Again",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 375
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%% visual score",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 411
+        }
+      },
+      {
+        "comment": "",
+        "key": "Group %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 403
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld photos · %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 405
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show %@ in Finder",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 482
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld × %lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 468
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 477
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 494
+        }
+      }
+    ]
+  },
+  "version": 1
+}

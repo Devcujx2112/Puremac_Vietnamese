@@ -1,0 +1,72 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Components/CleanupReceiptExport.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Couldn’t save the receipt",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save receipt…",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup receipt",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "Items reviewed: %lld",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Estimated removed",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved to Trash",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Trash location",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 88
+        }
+      }
+    ]
+  },
+  "version": 1
+}

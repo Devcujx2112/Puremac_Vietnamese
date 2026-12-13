@@ -1,0 +1,48 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/StorageExplorer.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "The selected item is not a folder: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Symbolic links cannot be scanned: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "App and document packages are excluded: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "The selected folder is stored in the cloud and has not been downloaded: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "The selected folder could not be read: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 67
+        }
+      }
+    ]
+  },
+  "version": 1
+}

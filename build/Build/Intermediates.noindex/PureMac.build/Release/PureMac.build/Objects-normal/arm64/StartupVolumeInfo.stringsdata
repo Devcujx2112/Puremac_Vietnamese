@@ -1,0 +1,16 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Components/StartupVolumeInfo.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Startup disk",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 11
+        }
+      }
+    ]
+  },
+  "version": 1
+}

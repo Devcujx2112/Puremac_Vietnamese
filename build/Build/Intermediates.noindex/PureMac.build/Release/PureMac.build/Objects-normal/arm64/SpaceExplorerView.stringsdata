@@ -1,0 +1,448 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/SpaceExplorerView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Choose a folder to inspect",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac measures allocated disk space without changing files.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inspect",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Space Explorer",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "No files were changed. Rescan this folder when you are ready.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 332
+        }
+      },
+      {
+        "comment": "",
+        "key": "Folder could not be inspected",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 324
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan stopped",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "Space Explorer",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Folder",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Another Folder",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter by name",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 231
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter by name",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 249
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 250
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find Duplicates Here",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 286
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 299
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 297
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose where to look",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 344
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select any folder to see which files and subfolders occupy the most disk space.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 346
+        }
+      },
+      {
+        "comment": "",
+        "key": "Symbolic links and cloud-only items are excluded.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 350
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measuring allocated space",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 361
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 363
+        }
+      },
+      {
+        "comment": "",
+        "key": "Preparing scan",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 366
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld items",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 372
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld skipped",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 375
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld inaccessible",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 378
+        }
+      },
+      {
+        "comment": "",
+        "key": "Size",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 412
+        }
+      },
+      {
+        "comment": "",
+        "key": "Share of scanned space",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 414
+        }
+      },
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 404
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld items shown",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "This folder is empty or its contents were excluded from the scan.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 429
+        }
+      },
+      {
+        "comment": "",
+        "key": "No measurable items",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "No matching items",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "allocated in this folder",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 491
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 file",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 645
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld files",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 645
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 folder",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 649
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld folders",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 649
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sizes are estimates. Fully shared copies count once.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 526
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld skipped · %lld inaccessible",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 529
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 545
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open folder",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 576
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 591
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show %@ in Finder",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 592
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Folder",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 599
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find Duplicates Here",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 600
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 602
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld skipped",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 617
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld inaccessible",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 618
+        }
+      },
+      {
+        "comment": "",
+        "key": "Package · %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 635
+        }
+      },
+      {
+        "comment": "",
+        "key": "File",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 641
+        }
+      }
+    ]
+  },
+  "version": 1
+}

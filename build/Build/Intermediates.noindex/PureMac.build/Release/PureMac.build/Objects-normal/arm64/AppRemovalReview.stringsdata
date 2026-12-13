@@ -1,0 +1,120 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Apps/AppRemovalReview.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Grant Access and Retry",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review Protected Items",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 221
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Permanently",
+        "location": {
+          "startingColumn": 78,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 121,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Trash location",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 153
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Put Back",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Leftovers",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 182
+        }
+      },
+      {
+        "comment": "",
+        "key": "These items could not be moved to the Trash. Deleting them with administrator access cannot be undone.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 185
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review removal",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 227
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review permanent deletion",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 228
+        }
+      },
+      {
+        "comment": "",
+        "key": "Removal results",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 229
+        }
+      }
+    ]
+  },
+  "version": 1
+}

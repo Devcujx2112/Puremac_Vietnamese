@@ -1,0 +1,8 @@
+/* Quyền hệ thống macOS */
+"NSAppleEventsUsageDescription" = "PureMac dùng Apple Events để tương tác với Finder khi hiện tệp.";
+"NSDesktopFolderUsageDescription" = "PureMac cần truy cập Màn hình nền để tìm rác và tệp mồ côi.";
+"NSDocumentsFolderUsageDescription" = "PureMac cần truy cập Tài liệu để tìm rác và tệp mồ côi.";
+"NSDownloadsFolderUsageDescription" = "PureMac cần truy cập Downloads để tìm rác và tệp mồ côi.";
+"NSRemovableVolumesUsageDescription" = "PureMac cần truy cập các ổ đĩa rời để quét tệp rác.";
+"NSSystemAdministrationUsageDescription" = "PureMac cần quyền quản trị hệ thống để dọn bộ nhớ đệm và gỡ ứng dụng hoàn toàn.";
+"NSHumanReadableCopyright" = "Bản quyền 2026. Giấy phép MIT.";

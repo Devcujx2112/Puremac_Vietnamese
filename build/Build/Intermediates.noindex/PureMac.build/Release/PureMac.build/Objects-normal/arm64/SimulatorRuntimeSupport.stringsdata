@@ -1,0 +1,24 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Logic/Utilities/SimulatorRuntimeSupport.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Xcode command-line tools not found — install Xcode or run xcode-select --install",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Simulator runtime",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 60
+        }
+      }
+    ]
+  },
+  "version": 1
+}

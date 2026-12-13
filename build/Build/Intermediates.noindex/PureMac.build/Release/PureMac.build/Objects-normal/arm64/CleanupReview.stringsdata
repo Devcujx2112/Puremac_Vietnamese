@@ -1,0 +1,176 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Models/CleanupReview.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Removed",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 308
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved to Trash",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "Restored",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 310
+        }
+      },
+      {
+        "comment": "",
+        "key": "Action completed",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 311
+        }
+      },
+      {
+        "comment": "",
+        "key": "Already gone",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 312
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 313
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected by macOS",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "Failed",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 315
+        }
+      },
+      {
+        "comment": "",
+        "key": "The original location is occupied.",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "The original folder is missing or changed.",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 145
+        }
+      },
+      {
+        "comment": "",
+        "key": "The item in Trash is missing or changed.",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not put the item back.",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not lock the workspace for restoration.",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not verify the restored item. Check its original location in Finder.",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · Delete files",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 292
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · %@",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 294
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · %@",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 295
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · Remove simulator runtime",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 296
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · Clean tool cache",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 297
+        }
+      },
+      {
+        "comment": "",
+        "key": "Permanent · Run cleanup action",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 298
+        }
+      }
+    ]
+  },
+  "version": 1
+}

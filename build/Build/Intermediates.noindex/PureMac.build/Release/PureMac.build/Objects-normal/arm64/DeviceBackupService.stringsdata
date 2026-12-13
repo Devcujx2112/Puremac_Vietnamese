@@ -1,0 +1,16 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/DeviceBackupService.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Backup removal was cancelled. Remaining backups were left in place.",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 137
+        }
+      }
+    ]
+  },
+  "version": 1
+}

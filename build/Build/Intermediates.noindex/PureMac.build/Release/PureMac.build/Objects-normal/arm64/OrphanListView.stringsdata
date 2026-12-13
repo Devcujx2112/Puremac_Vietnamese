@@ -1,0 +1,168 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Orphans/OrphanListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Leftovers",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning for orphaned files...",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Orphaned Files",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "No leftover files from uninstalled apps were found.",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan for Orphans",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Leftovers",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find leftovers from deleted apps",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan for Orphans",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Leftovers",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld files",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy Path",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Always Ignore",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review this file",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan for Orphans",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld selected",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deselect All",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select All",
+        "location": {
+          "startingColumn": 86,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ignore Selected (%lld)",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review Selected Leftovers",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 133
+        }
+      }
+    ]
+  },
+  "version": 1
+}

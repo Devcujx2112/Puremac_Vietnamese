@@ -1,0 +1,280 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/ProtectionView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Protection",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protection",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Run audit",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 210
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check again",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 214
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check built-in safeguards",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "The audit reads current settings and does not change your Mac. It is a configuration review, not a malware scan.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gatekeeper",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 320
+        }
+      },
+      {
+        "comment": "",
+        "key": "FileVault",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 322
+        }
+      },
+      {
+        "comment": "",
+        "key": "Application Firewall",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 324
+        }
+      },
+      {
+        "comment": "",
+        "key": "System Integrity Protection",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 326
+        }
+      },
+      {
+        "comment": "",
+        "key": "XProtect",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 328
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checked %@. Unknown means the setting could not be confirmed.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "App permissions",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review which apps can access private data and hardware.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Full Disk Access",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 153
+        }
+      },
+      {
+        "comment": "",
+        "key": "Location",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 156
+        }
+      },
+      {
+        "comment": "",
+        "key": "Camera",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "Microphone",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Browser privacy",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Browser controls must be reviewed inside each browser. PureMac does not change cookies, history, site permissions, or extensions.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Safari: Settings > Privacy",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Safari privacy guide",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 187
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chrome privacy guide",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Installed",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "On",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 387
+        }
+      },
+      {
+        "comment": "",
+        "key": "Off",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 389
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unknown",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "Security Settings",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 335
+        }
+      },
+      {
+        "comment": "",
+        "key": "FileVault Settings",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 337
+        }
+      },
+      {
+        "comment": "",
+        "key": "Firewall Settings",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 339
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple Guide",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 341
+        }
+      },
+      {
+        "comment": "",
+        "key": "Software Update",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 343
+        }
+      }
+    ]
+  },
+  "version": 1
+}

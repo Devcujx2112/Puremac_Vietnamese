@@ -1,0 +1,352 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/AppUpdatesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "App Updates",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upgrade selected apps?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew not found",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Install Homebrew to check cask apps here. Apps from the App Store and direct downloads use their own update channels.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew apps are up to date",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "No updates are currently available for the cask apps Homebrew manages.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 192
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check Again",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check for Updates",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upgrade 1 App",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upgrade %lld Apps",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": ", and %lld more",
+        "location": {
+          "startingColumn": 95,
+          "startingLine": 437
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew will upgrade %@. It may quit running apps and remove superseded cask versions as part of its normal upgrade process.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 439
+        }
+      },
+      {
+        "comment": "",
+        "key": "App Updates",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review and update apps installed as Homebrew casks.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last checked",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "Updates from Homebrew",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 134
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking asks Homebrew to refresh its package data as needed and contacts Homebrew's configured sources. PureMac only lists cask apps managed by this Homebrew installation.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking Homebrew casks",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refreshing package data and comparing installed versions.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't check for updates",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 174
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try Again",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check installed cask apps",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 200
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac will ask Homebrew for available versions when you start the check.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check for Updates",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select the apps Homebrew should upgrade.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 update available",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 418
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld updates available",
+        "location": {
+          "startingColumn": 98,
+          "startingLine": 418
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 257
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select %@",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "App bundle missing",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 282
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pinned",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 274
+        }
+      },
+      {
+        "comment": "",
+        "key": "Installed %@",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 330
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@  ·  %@",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 332
+        }
+      },
+      {
+        "comment": "",
+        "key": "Available",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open App Store Updates",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 347
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apps outside Homebrew",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open the App Store updates page. Direct-download apps may provide their own updater.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 342
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select apps to update",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 386
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 app selected",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 422
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld apps selected",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 422
+        }
+      },
+      {
+        "comment": "",
+        "key": "Updating…",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 400
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ %@ to %@",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 431
+        }
+      }
+    ]
+  },
+  "version": 1
+}

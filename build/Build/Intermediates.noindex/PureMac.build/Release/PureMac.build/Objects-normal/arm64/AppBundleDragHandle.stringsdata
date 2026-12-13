@@ -1,0 +1,48 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Components/AppBundleDragHandle.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Drag this icon into the Full Disk Access list in System Settings.",
+        "location": {
+          "startingColumn": 15,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac.app",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Drag to the Settings list",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "USED",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "SCANNING",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 68
+        }
+      }
+    ]
+  },
+  "version": 1
+}

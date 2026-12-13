@@ -1,0 +1,40 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/PureMacApp.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Select an application (.app) to uninstall.",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Updates",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Setup guide…",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check for Updates",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 148
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,512 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/DashboardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Last scan",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Storage details unavailable",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 166
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refresh disk information",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refresh disk information",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Startup disk",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 134
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ available of %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Used",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Purgeable",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Purgeable space is managed by macOS and is not included in cleanup.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "Purgeable space is managed by macOS and is not included in cleanup.",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Keep PureMac open until cleanup finishes.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 196
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review scan results",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 229
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last cleanup receipt",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan this Mac",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 214
+        }
+      },
+      {
+        "comment": "",
+        "key": "Smart Scan",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 207
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check caches, logs, and other removable files without changing them.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 208
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tools",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 222
+        }
+      },
+      {
+        "comment": "",
+        "key": "Space Explorer",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "Browse folders by size",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "Installed Apps",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove apps and related files",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan scope",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 278
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld areas",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "Found so far",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 318
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning your Mac",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 312
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop scan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 307
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stopping keeps the results found so far.",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "Finish review",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 358
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review selected",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 360
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld selected",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 342
+        }
+      },
+      {
+        "comment": "",
+        "key": "Estimated size: %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 346
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selected outside filters: %lld",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 351
+        }
+      },
+      {
+        "comment": "",
+        "key": "No matching files",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "No results yet",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 433
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing to clean",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 433
+        }
+      },
+      {
+        "comment": "",
+        "key": "No reclaimable items were found before the scan stopped.",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 437
+        }
+      },
+      {
+        "comment": "",
+        "key": "No reclaimable items were found in the areas checked.",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 438
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan again",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 455
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selected only",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 398
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search names or paths",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 383
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "Matching items: %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 417
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review by",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 403
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear filters",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 412
+        }
+      },
+      {
+        "comment": "",
+        "key": "Largest items",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 404
+        }
+      },
+      {
+        "comment": "",
+        "key": "By category",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 405
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected caches and app containers will be skipped.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 444
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set up",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 447
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set up Full Disk Access",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 451
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show more items",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 487
+        }
+      },
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Category",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 473
+        }
+      },
+      {
+        "comment": "",
+        "key": "Size",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld selected",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 515
+        }
+      },
+      {
+        "comment": "",
+        "key": "Return to results",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 538
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 542
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changed since review. Scan again to review this item.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 584
+        }
+      },
+      {
+        "comment": "",
+        "key": "Current scan path",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 618
+        }
+      },
+      {
+        "comment": "",
+        "key": "Preparing the next area…",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 612
+        }
+      },
+      {
+        "comment": "",
+        "key": "Each bar compares its category with the largest estimate. Categories can overlap.",
+        "location": {
+          "startingColumn": 15,
+          "startingLine": 761
+        }
+      },
+      {
+        "comment": "",
+        "key": "Category estimates",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 707
+        }
+      },
+      {
+        "comment": "",
+        "key": "By category",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 711
+        }
+      },
+      {
+        "comment": "",
+        "key": "All categories",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 712
+        }
+      }
+    ]
+  },
+  "version": 1
+}

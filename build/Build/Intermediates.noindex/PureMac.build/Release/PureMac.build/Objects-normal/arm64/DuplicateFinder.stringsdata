@@ -1,0 +1,120 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/DuplicateFinder.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Symbolic link",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Package contents",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cloud-only file",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hard-linked copy",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Access denied",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changed during scan",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not read",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "The selected folder cannot be scanned: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "The protected copy cannot be moved to Trash: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "The copy marked Keep is missing or changed: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "A selected file is missing or changed: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "A selected file no longer matches its kept copy: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Shares storage with %@",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 249
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unknown file",
+        "location": {
+          "startingColumn": 100,
+          "startingLine": 365
+        }
+      }
+    ]
+  },
+  "version": 1
+}

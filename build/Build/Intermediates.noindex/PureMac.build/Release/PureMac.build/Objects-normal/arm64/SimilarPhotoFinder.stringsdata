@@ -1,0 +1,16 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/SimilarPhotoFinder.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "The selected folder cannot be scanned: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 68
+        }
+      }
+    ]
+  },
+  "version": 1
+}

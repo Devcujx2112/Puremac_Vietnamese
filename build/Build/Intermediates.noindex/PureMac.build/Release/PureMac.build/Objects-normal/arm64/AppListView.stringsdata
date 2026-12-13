@@ -1,0 +1,128 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Apps/AppListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Search apps",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uninstaller",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Installed Apps",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select an App",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select an app from the list to see all its related files across your system.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refresh",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review Removal",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Apps Found",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not find any installed applications.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Retry",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loading installed apps...",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "No matching apps",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Application",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "Size",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 113
+        }
+      }
+    ]
+  },
+  "version": 1
+}

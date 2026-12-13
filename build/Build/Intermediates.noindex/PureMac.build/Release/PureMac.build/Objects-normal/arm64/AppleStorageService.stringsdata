@@ -1,0 +1,88 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/AppleStorageService.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Apple Intelligence models",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "Downloaded screen savers",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "GarageBand support files",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple Loops",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "iPhone and iPad backups",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "The known generative-model folder. macOS manages these assets; this size is not a promise of space you can recover.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Downloaded Apple aerial assets. Change the selected wallpaper or screen saver in System Settings.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sound libraries and support files may be shared with music apps. Review Music Creation in Storage settings.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Loops used by GarageBand and Logic Pro. Review Music Creation in Storage settings before removing sounds.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Local device backups can contain your only restore copy. Review individual backups below or use Finder's Manage Backups.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 32
+        }
+      }
+    ]
+  },
+  "version": 1
+}

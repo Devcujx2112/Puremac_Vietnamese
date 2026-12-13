@@ -1,0 +1,112 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/ApplicationUpdater.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Homebrew updated the selected app.",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew updated the %lld selected apps.",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 156
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew finished, but 1 selected app still reports an update.",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew finished, but %lld selected apps still report updates.",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew finished. Check again to verify installed versions.",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew finished. Check again to verify installed versions.",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 165
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew was not found in a standard installation location.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew returned update information PureMac could not read.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew returned an invalid cask identifier: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select at least one app to update.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew did not finish before the operation timed out.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew produced more output than PureMac could safely retain.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "Homebrew exited with status %d.",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 298
+        }
+      }
+    ]
+  },
+  "version": 1
+}

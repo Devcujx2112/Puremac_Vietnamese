@@ -1,0 +1,192 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/CleaningEngine.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Could not verify this item.",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 127
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changed since review. Scan again to review this item.",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "Excluded from cleanup: %@",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped XcodeBuildMCP DerivedData: lifecycle lock is unavailable: %@",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 318
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aborting delete: path resolution changed between check and unlink for %@",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped symlink or unsafe path: %@ -> %@",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 280
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped symlink or unsafe path: %@",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 261
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refusing administrator escalation for XcodeBuildMCP DerivedData: %@",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 375
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ at %@: %@",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 393
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changed since review. Scan again to review this item.",
+        "location": {
+          "startingColumn": 75,
+          "startingLine": 512
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ at %@ survived admin removal",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 520
+        }
+      },
+      {
+        "comment": "",
+        "key": "Docker isn't running — start Docker Desktop or OrbStack, then clean again",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 665
+        }
+      },
+      {
+        "comment": "",
+        "key": "docker system prune failed (exit %d)",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 668
+        }
+      },
+      {
+        "comment": "",
+        "key": "Docker CLI not found — install Docker Desktop or OrbStack",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 639
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't run docker system prune: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 653
+        }
+      },
+      {
+        "comment": "",
+        "key": "Simulator services unavailable — open Xcode once, then try again",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 955
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't delete simulator runtime %@",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 958
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@: needs administrator access to thin; skipped",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 1262
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't thin %@: %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1266
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped unsafe path for thinning: %@ -> %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1245
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@: needs administrator access to modify the app; skipped",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 1302
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't remove localization %@: %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped symlink or unsafe path: %@ -> %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1281
+        }
+      }
+    ]
+  },
+  "version": 1
+}

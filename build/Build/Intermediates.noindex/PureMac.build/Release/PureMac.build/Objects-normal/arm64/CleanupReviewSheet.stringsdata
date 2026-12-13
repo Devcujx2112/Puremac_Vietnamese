@@ -1,0 +1,184 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Components/CleanupReviewSheet.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Review removal",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selected: %lld · %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "This will permanently delete the selected files. This cannot be undone.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "You can recover these items until the Trash is emptied.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Files and cleanup actions marked Permanent cannot be undone. Items marked Move to Trash can be recovered until the Trash is emptied.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Permanently",
+        "location": {
+          "startingColumn": 81,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 85,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove Selected (%lld)",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Items: %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "The item in Trash is missing or changed.",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Needs attention",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup receipt",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Items reviewed: %lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Estimated removed",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 199
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved to Trash",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 200
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld items shown",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show more items",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 194
+        }
+      },
+      {
+        "comment": "",
+        "key": "Put Back",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 244
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Trash folder",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 253
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Trash",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 253
+        }
+      }
+    ]
+  },
+  "version": 1
+}

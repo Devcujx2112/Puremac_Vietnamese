@@ -1,0 +1,208 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/ProcessResourcesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "No matching apps or processes",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show top 8",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show all apps and processes",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live updates paused",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Process information is unavailable. Try Activity Monitor for more detail.",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "About these readings",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apps and processes",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 21
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sort by",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search apps and processes",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measuring apps and processes…",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU values appear after the next sample.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Some processes started or stopped since the last sample. Their values appear in the next one.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "System processes are not listed. Use Activity Monitor for those.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU uses the Mac’s total capacity. App helpers are grouped with their app.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "App memory shows resident memory, including shared pages. App totals can differ from the summary.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory estimate includes active, wired and compressed memory.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 125
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 process",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld processes",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 172
+        }
+      },
+      {
+        "comment": "",
+        "key": "Some of this app's processes have no CPU reading yet, so this total is partial.",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 184
+        }
+      }
+    ]
+  },
+  "version": 1
+}

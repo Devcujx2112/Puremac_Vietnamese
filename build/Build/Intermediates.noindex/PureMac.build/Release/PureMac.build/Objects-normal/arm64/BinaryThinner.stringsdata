@@ -1,0 +1,104 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/BinaryThinner.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Not writable by current user: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cannot modify %@: its entitlements require the original developer signature",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cannot thin %@: it is signed and notarized, and stripping a slice would break its signature",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "lipo failed for %@: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not swap modified bundle into place at %@: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Re-signing failed for %@: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Signature verification failed for %@: %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "No removable slices in %@",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "localization is outside the app bundle",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "could not stage a working copy: %@",
+        "location": {
+          "startingColumn": 81,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "original bundle left at %@",
+        "location": {
+          "startingColumn": 85,
+          "startingLine": 278
+        }
+      },
+      {
+        "comment": "",
+        "key": "binary is outside the app bundle",
+        "location": {
+          "startingColumn": 75,
+          "startingLine": 291
+        }
+      }
+    ]
+  },
+  "version": 1
+}

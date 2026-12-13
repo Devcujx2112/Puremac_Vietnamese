@@ -1,0 +1,391 @@
+{
+  "" : {
+    "const-values" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.swiftconstvalues",
+    "dependencies" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.d",
+    "diagnostics" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.dia",
+    "emit-module-dependencies" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary-emit-module.dia",
+    "pch" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.swiftdeps"
+  },
+  "/Users/devcujx/PureMac/PureMac/Core/AppConstants.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppConstants.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppConstants.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppConstants.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Core/CleanupUITestFixture.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupUITestFixture.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupUITestFixture.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupUITestFixture.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Extensions/Theme.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Theme.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/AppInfoFetcher.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppInfoFetcher.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppInfoFetcher.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppInfoFetcher.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/AppPathFinder.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppPathFinder.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppPathFinder.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppPathFinder.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/Conditions.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Conditions.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Conditions.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Conditions.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/LanguageFilesScanner.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/LanguageFilesScanner.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/LanguageFilesScanner.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/LanguageFilesScanner.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/Locations.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Locations.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Locations.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Locations.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/StringNormalization.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StringNormalization.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StringNormalization.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StringNormalization.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Scanning/UniversalBinaryScanner.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UniversalBinaryScanner.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UniversalBinaryScanner.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UniversalBinaryScanner.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/CLI.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CLI.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CLI.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CLI.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/DevToolCaches.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DevToolCaches.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DevToolCaches.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DevToolCaches.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/FileProtection.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileProtection.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileProtection.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileProtection.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/FileSize.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileSize.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileSize.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FileSize.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/Logger.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Logger.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Logger.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Logger.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/OrphanSafetyPolicy.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanSafetyPolicy.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanSafetyPolicy.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanSafetyPolicy.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/ProviderPaths.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProviderPaths.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProviderPaths.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProviderPaths.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/SimulatorRuntimeSupport.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimulatorRuntimeSupport.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimulatorRuntimeSupport.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimulatorRuntimeSupport.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Logic/Utilities/XcodeBuildMCPDerivedDataSupport.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/XcodeBuildMCPDerivedDataSupport.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/XcodeBuildMCPDerivedDataSupport.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/XcodeBuildMCPDerivedDataSupport.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Models/AppLanguage.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppLanguage.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppLanguage.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppLanguage.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Models/AppleFeature.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeature.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeature.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeature.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Models/CleanupReview.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReview.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReview.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReview.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Models/Models.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Models/ScanError.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanError.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanError.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanError.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/PureMacApp.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMacApp.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMacApp.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMacApp.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/AppleStorageService.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleStorageService.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleStorageService.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleStorageService.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/ApplicationUpdater.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ApplicationUpdater.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ApplicationUpdater.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ApplicationUpdater.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/BinaryThinner.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/BinaryThinner.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/BinaryThinner.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/BinaryThinner.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/CleaningEngine.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleaningEngine.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleaningEngine.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleaningEngine.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/CleanupExclusions.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupExclusions.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupExclusions.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupExclusions.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/DeviceBackupService.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DeviceBackupService.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DeviceBackupService.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DeviceBackupService.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/DuplicateFinder.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinder.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinder.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinder.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/FullDiskAccessManager.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FullDiskAccessManager.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FullDiskAccessManager.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/FullDiskAccessManager.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/Haptics.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Haptics.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Haptics.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/Haptics.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/MenuBarController.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarController.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarController.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarController.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/PerformanceInspector.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceInspector.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceInspector.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceInspector.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/PermissionCoordinator.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionCoordinator.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionCoordinator.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionCoordinator.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/ProcessResourceMonitor.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourceMonitor.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourceMonitor.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourceMonitor.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/ProtectionAudit.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionAudit.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionAudit.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionAudit.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/ScanEngine.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanEngine.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanEngine.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ScanEngine.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/SchedulerService.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SchedulerService.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SchedulerService.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SchedulerService.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/SimilarPhotoFinder.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotoFinder.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotoFinder.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotoFinder.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/StorageExplorer.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StorageExplorer.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StorageExplorer.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StorageExplorer.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/SystemMonitor.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SystemMonitor.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SystemMonitor.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SystemMonitor.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Services/UpdateService.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UpdateService.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UpdateService.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/UpdateService.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/ViewModels/AppState.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppState.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppState.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppState.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Apps/AppFilesView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppFilesView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppFilesView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppFilesView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Apps/AppListView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppListView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppListView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppListView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Apps/AppRemovalReview.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppRemovalReview.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppRemovalReview.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppRemovalReview.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/CategoryDetailView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CategoryDetailView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CategoryDetailView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CategoryDetailView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/AppBundleDragHandle.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppBundleDragHandle.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppBundleDragHandle.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppBundleDragHandle.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/AppTheme.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppTheme.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppTheme.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppTheme.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/AppearancePill.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppearancePill.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppearancePill.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppearancePill.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/CleanupReceiptExport.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReceiptExport.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReceiptExport.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReceiptExport.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/CleanupReviewSheet.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReviewSheet.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReviewSheet.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/CleanupReviewSheet.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/DashboardCharts.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardCharts.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardCharts.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardCharts.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/EmptyStateView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/EmptyStateView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/EmptyStateView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/EmptyStateView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/MenuBarMonitorView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarMonitorView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarMonitorView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MenuBarMonitorView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/PermissionSheet.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionSheet.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionSheet.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PermissionSheet.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/StartupVolumeInfo.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StartupVolumeInfo.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StartupVolumeInfo.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/StartupVolumeInfo.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Components/ToolSwitcher.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ToolSwitcher.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ToolSwitcher.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ToolSwitcher.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/DashboardView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DashboardView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/MainWindow.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MainWindow.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MainWindow.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/MainWindow.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/OnboardingView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OnboardingView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OnboardingView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OnboardingView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Orphans/OrphanListView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanListView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanListView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/OrphanListView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Settings/AppUpdateSettingsView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdateSettingsView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdateSettingsView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdateSettingsView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Settings/SettingsView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/AppUpdatesView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdatesView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdatesView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppUpdatesView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/AppleFeaturesView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeaturesView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeaturesView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/AppleFeaturesView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/DuplicateFinderView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinderView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinderView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/DuplicateFinderView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/PerformanceView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PerformanceView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/ProcessResourcesView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourcesView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourcesView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProcessResourcesView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/ProtectionView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/ProtectionView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/SimilarPhotosView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotosView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotosView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SimilarPhotosView.o"
+  },
+  "/Users/devcujx/PureMac/PureMac/Views/Tools/SpaceExplorerView.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SpaceExplorerView.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SpaceExplorerView.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/SpaceExplorerView.o"
+  },
+  "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/PureMac.build/Release/PureMac.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

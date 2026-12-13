@@ -1,0 +1,16 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/MenuBarController.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "System Monitor",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 54
+        }
+      }
+    ]
+  },
+  "version": 1
+}

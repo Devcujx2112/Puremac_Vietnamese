@@ -1,0 +1,56 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Models/ScanError.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Permission denied when accessing '%@'. Grant Full Disk Access in System Settings.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "Failed to enumerate directory '%@': %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Failed to execute '%@': %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Invalid data encountered: %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "The privileged helper tool is not installed or unavailable.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "The operation was cancelled.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 24
+        }
+      }
+    ]
+  },
+  "version": 1
+}

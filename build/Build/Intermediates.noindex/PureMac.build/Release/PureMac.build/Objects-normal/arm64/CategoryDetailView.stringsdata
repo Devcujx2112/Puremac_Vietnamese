@@ -1,0 +1,360 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/CategoryDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Cleanup receipt",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter cleanup files",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "No matching files",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try another name, size, or date range.",
+        "location": {
+          "startingColumn": 124,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear filters",
+        "location": {
+          "startingColumn": 223,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "No files found",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "There are no cleanup items in this category.",
+        "location": {
+          "startingColumn": 125,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Some protected locations are unavailable. Full Disk Access allows a more complete scan.",
+        "location": {
+          "startingColumn": 174,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "See what is taking up space",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan first, then review the exact files before removing anything.",
+        "location": {
+          "startingColumn": 104,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan this category",
+        "location": {
+          "startingColumn": 237,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning %@…",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop scan",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Waiting for administrator approval",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleaning",
+        "location": {
+          "startingColumn": 98,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld items · %@ found",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find a file or path",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Filter cleanup files",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "Size",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Modified",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sort",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 164
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld of %lld items shown",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 172
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select visible",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deselect visible",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear selection",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 230
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld selected · %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 217
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup permanently removes files unless marked Move to Trash.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "Includes %lld selected items hidden by filters.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review removal",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select %@",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 328
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select %@",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 378
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal %@ in Finder",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 379
+        }
+      },
+      {
+        "comment": "",
+        "key": "Managed cleanup action",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 350
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changed since review. Scan again to review this item.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 357
+        }
+      },
+      {
+        "comment": "",
+        "key": "Personal data or an optional cleanup action. Left unselected by default.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 346
+        }
+      },
+      {
+        "comment": "",
+        "key": "Personal data or an optional cleanup action. Left unselected by default.",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 347
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copy path",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 386
+        }
+      },
+      {
+        "comment": "",
+        "key": "Always exclude from cleanup",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 391
+        }
+      }
+    ]
+  },
+  "version": 1
+}

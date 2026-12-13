@@ -1,0 +1,12 @@
+{
+  "/Users/devcujx/PureMac/PureMac/Views/Components/AppBundleDragHandle.swift" : {
+    "abi-baseline-json" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac.abi.json",
+    "const-values" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.swiftconstvalues",
+    "dependencies" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.d",
+    "diagnostics" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-primary.dia",
+    "objc-header" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac-Swift.h",
+    "swiftdoc" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac.swiftdoc",
+    "swiftmodule" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac.swiftmodule",
+    "swiftsourceinfo" : "/Users/devcujx/PureMac/build/Build/Intermediates.noindex/PureMac.build/Release/PureMac.build/Objects-normal/arm64/PureMac.swiftsourceinfo"
+  }
+}

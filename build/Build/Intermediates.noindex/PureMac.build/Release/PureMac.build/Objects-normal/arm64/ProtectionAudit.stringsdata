@@ -1,0 +1,136 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/ProtectionAudit.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": ", ",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 394
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple's built-in malware protection is installed. Update recency is managed by macOS.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 398
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac could not confirm the local XProtect installation.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "App downloads are checked before opening.",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 337
+        }
+      },
+      {
+        "comment": "",
+        "key": "Downloaded apps are not being assessed by Gatekeeper.",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "The startup disk is encrypted with FileVault.",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 344
+        }
+      },
+      {
+        "comment": "",
+        "key": "The startup disk is not encrypted with FileVault.",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 347
+        }
+      },
+      {
+        "comment": "",
+        "key": "Incoming network connections are filtered.",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 353
+        }
+      },
+      {
+        "comment": "",
+        "key": "The macOS application firewall is turned off.",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 356
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected system locations and processes are restricted.",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 360
+        }
+      },
+      {
+        "comment": "",
+        "key": "System Integrity Protection is turned off.",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 363
+        }
+      },
+      {
+        "comment": "",
+        "key": "The system returned an unrecognized status.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 372
+        }
+      },
+      {
+        "comment": "",
+        "key": "The check timed out.",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 328
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac could not read this setting.",
+        "location": {
+          "startingColumn": 105,
+          "startingLine": 328
+        }
+      },
+      {
+        "comment": "",
+        "key": "engine %@",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "definitions %@",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 392
+        }
+      }
+    ]
+  },
+  "version": 1
+}

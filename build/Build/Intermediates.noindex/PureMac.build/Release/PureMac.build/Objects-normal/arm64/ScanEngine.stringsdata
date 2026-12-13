@@ -1,0 +1,136 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/ScanEngine.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%@ (sandbox cache)",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 207
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama Logs",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 239
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama Cache",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 243
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama Electron Cache",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 247
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama WebKit Data",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama Saved State",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 255
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ollama CLI Prompt History (Optional)",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "LM Studio Server Logs",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 265
+        }
+      },
+      {
+        "comment": "",
+        "key": "LM Studio Conversations (Optional)",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 269
+        }
+      },
+      {
+        "comment": "",
+        "key": "APFS purgeable disk space",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 420
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time Machine snapshot: %@",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 436
+        }
+      },
+      {
+        "comment": "",
+        "key": "npm cache",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 642
+        }
+      },
+      {
+        "comment": "",
+        "key": "yarn classic cache",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 647
+        }
+      },
+      {
+        "comment": "",
+        "key": "pnpm content-addressable store",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 656
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ (Gradle is running)",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 754
+        }
+      },
+      {
+        "comment": "",
+        "key": "Docker prune (stopped containers, dangling images, build cache)",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 935
+        }
+      }
+    ]
+  },
+  "version": 1
+}

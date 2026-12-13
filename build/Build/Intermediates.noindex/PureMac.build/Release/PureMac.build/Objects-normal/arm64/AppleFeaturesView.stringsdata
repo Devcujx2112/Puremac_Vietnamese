@@ -1,0 +1,496 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/AppleFeaturesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Apple Features",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't complete the action",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple Features section",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple Features",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review optional features and the storage used by Apple downloads.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Finishing backup removal. New scans are available when it stops.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Changes are made in Apple's settings. PureMac does not detect or verify whether a feature is enabled.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "No features match your search.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Availability also depends on your Mac model, language, region, account, and device management. Apple Intelligence requires a supported Mac with Apple silicon. Setting names can vary between macOS versions.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find a feature",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear search",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 132
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measure storage",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 175
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measure again",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 175
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple downloads",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 166
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measure known locations without deleting files. These sizes are not a recoverable-space estimate.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "Measuring Apple storage…",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 184
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 187
+        }
+      },
+      {
+        "comment": "",
+        "key": "Storage settings",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 208
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wallpaper settings",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 209
+        }
+      },
+      {
+        "comment": "",
+        "key": "Backup removal is available after the current scan or cleanup finishes.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 255
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld backup locations could not be included",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 260
+        }
+      },
+      {
+        "comment": "",
+        "key": "No complete local device backups were found.",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 273
+        }
+      },
+      {
+        "comment": "",
+        "key": "No backups are available to select. Review the scan issues above.",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 273
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan again",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find backups",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "iPhone and iPad backups",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review complete local backups individually. Selected backups move to the Trash after confirmation.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking and moving selected backups to the Trash…",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking local backups…",
+        "location": {
+          "startingColumn": 100,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 244
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld selected",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 289
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review selected backups",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select backup %@",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Modified %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 325
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Mail",
+        "location": {
+          "startingColumn": 76,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Settings",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple guide",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 479
+        }
+      },
+      {
+        "comment": "",
+        "key": "Requires macOS %lld.%lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 494
+        }
+      },
+      {
+        "comment": "",
+        "key": "Not found",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 517
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unavailable",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 518
+        }
+      },
+      {
+        "comment": "",
+        "key": "Not fully measured",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 522
+        }
+      },
+      {
+        "comment": "",
+        "key": "0 bytes",
+        "location": {
+          "startingColumn": 110,
+          "startingLine": 522
+        }
+      },
+      {
+        "comment": "",
+        "key": "At least %@",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 525
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unknown",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 520
+        }
+      },
+      {
+        "comment": "",
+        "key": "Partial measurement: %lld skipped, %lld inaccessible.%@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 549
+        }
+      },
+      {
+        "comment": "",
+        "key": "This location could not be measured. Permissions or protected system storage may prevent access.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 553
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show in Finder",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 558
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wallpaper settings",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 561
+        }
+      },
+      {
+        "comment": "",
+        "key": "Storage settings",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 563
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moving backups to the Trash does not free disk space. Emptying the Trash is a separate action.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 588
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved paths",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 598
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld backups moved to the Trash",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 581
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dismiss report",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 584
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move %lld backups to the Trash?",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 624
+        }
+      },
+      {
+        "comment": "",
+        "key": "Removing your only backup prevents you from restoring that device from this Mac. Disconnect devices and stop any active backups before continuing.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 626
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac rechecks each selected backup before moving it. Emptying the Trash is a separate action.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 647
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wait for the current scan or cleanup to finish before moving backups.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 651
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 657
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 659
+        }
+      }
+    ]
+  },
+  "version": 1
+}

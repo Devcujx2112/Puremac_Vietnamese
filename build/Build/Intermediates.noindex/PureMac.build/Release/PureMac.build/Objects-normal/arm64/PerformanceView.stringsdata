@@ -1,0 +1,512 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/PerformanceView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Performance",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete local snapshot?",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Snapshot could not be deleted",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 103
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inspect startup items and local snapshots again",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refresh",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete Snapshot",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "This permanently removes %@. Its size is unknown, and the action cannot be undone.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 256
+        }
+      },
+      {
+        "comment": "",
+        "key": "This permanently removes the selected Time Machine snapshot.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 254
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unknown error",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Performance",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Activity Monitor",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try Again",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inspection stopped",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inspecting startup items and local snapshots…",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Some information could not be read (%lld)",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "No launchd items found",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 194
+        }
+      },
+      {
+        "comment": "",
+        "key": "Launch agents and daemons installed outside macOS system folders",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 188
+        }
+      },
+      {
+        "comment": "",
+        "key": "Login Items Settings",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "Startup and background items",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 207
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld found",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 209
+        }
+      },
+      {
+        "comment": "",
+        "key": "No local snapshots reported",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 225
+        }
+      },
+      {
+        "comment": "",
+        "key": "macOS does not report reliable per-snapshot sizes in this listing.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 234
+        }
+      },
+      {
+        "comment": "",
+        "key": "Local snapshots",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld found",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 220
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time Machine Settings",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 222
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ of %@",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 380
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unavailable",
+        "location": {
+          "startingColumn": 88,
+          "startingLine": 379
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ of %@",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 386
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unavailable",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apps and processes",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 345
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last minute",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 354
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 356
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 357
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 358
+        }
+      },
+      {
+        "comment": "",
+        "key": "Paused",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 358
+        }
+      },
+      {
+        "comment": "",
+        "key": "System Monitor",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 402
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "Paused",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "Total CPU capacity",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 410
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 409
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 412
+        }
+      },
+      {
+        "comment": "",
+        "key": "Disk",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 415
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Base",
+        "location": {
+          "startingColumn": 78,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 103,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resource",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 478
+        }
+      },
+      {
+        "comment": "",
+        "key": "CPU",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 478
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resource",
+        "location": {
+          "startingColumn": 101,
+          "startingLine": 478
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 483
+        }
+      },
+      {
+        "comment": "",
+        "key": "Base",
+        "location": {
+          "startingColumn": 78,
+          "startingLine": 483
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 103,
+          "startingLine": 483
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resource",
+        "location": {
+          "startingColumn": 137,
+          "startingLine": 483
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 487
+        }
+      },
+      {
+        "comment": "",
+        "key": "Memory",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 487
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resource",
+        "location": {
+          "startingColumn": 107,
+          "startingLine": 487
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal plist in Finder",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 573
+        }
+      },
+      {
+        "comment": "",
+        "key": "Disabled",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 546
+        }
+      },
+      {
+        "comment": "",
+        "key": "Program not declared in this plist",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 550
+        }
+      },
+      {
+        "comment": "",
+        "key": "Size unavailable",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 607
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 616
+        }
+      }
+    ]
+  },
+  "version": 1
+}

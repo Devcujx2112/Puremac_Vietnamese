@@ -1,0 +1,200 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/MainWindow.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Couldn't clean everything",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 349
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleaning",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 350
+        }
+      },
+      {
+        "comment": "",
+        "key": "Care",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 132
+        }
+      },
+      {
+        "comment": "",
+        "key": "Applications",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning",
+        "location": {
+          "startingColumn": 96,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning",
+        "location": {
+          "startingColumn": 103,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scanning",
+        "location": {
+          "startingColumn": 96,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "Developer Cleanup",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tools",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 154
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac",
+        "location": {
+          "startingColumn": 17,
+          "startingLine": 451
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select a tool from the sidebar.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 453
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find a Tool",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 395
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find a Tool",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 392
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 407
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 405
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set up",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dismiss",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 481
+        }
+      },
+      {
+        "comment": "",
+        "key": "Full Disk Access is off",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 464
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected caches and app containers will be skipped.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 465
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dismiss",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 478
+        }
+      }
+    ]
+  },
+  "version": 1
+}

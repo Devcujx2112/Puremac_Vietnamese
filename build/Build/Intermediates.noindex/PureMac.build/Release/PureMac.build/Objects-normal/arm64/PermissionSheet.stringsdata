@@ -1,0 +1,176 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Components/PermissionSheet.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Or drag the icon on the left straight into Settings.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Settings & reveal PureMac",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "Turn on PureMac",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 134
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toggle the row that appears.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "Authenticate",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Touch ID or password.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "Done",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "We auto-retry — no need to come back.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 141
+        }
+      },
+      {
+        "comment": "",
+        "key": "Watching for permission change…",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try this if PureMac doesn't appear:",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 188
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal app",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 195
+        }
+      },
+      {
+        "comment": "",
+        "key": "Drag PureMac.app into the list",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 196
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset + reprompt",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear stale TCC entry",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 203
+        }
+      },
+      {
+        "comment": "",
+        "key": "+ %lld more",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld blocked path(s)",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 280
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 288
+        }
+      },
+      {
+        "comment": "",
+        "key": "Access granted",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 320
+        }
+      },
+      {
+        "comment": "",
+        "key": "Retrying the operation now.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 322
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skip for now",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "I granted it — retry",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 343
+        }
+      }
+    ]
+  },
+  "version": 1
+}

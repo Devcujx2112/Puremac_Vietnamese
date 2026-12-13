@@ -1,0 +1,16 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Logic/Utilities/XcodeBuildMCPDerivedDataSupport.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%@: Legacy DerivedData",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 237
+        }
+      }
+    ]
+  },
+  "version": 1
+}

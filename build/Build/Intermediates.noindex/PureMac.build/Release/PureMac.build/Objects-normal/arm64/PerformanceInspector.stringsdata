@@ -1,0 +1,200 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Services/PerformanceInspector.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "User agent",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "System-wide agent",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "System daemon",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time Machine",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "System update",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Local snapshot",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "The launch item is not a property-list dictionary.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "This snapshot does not have a verified Time Machine timestamp.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ did not finish within the allowed time.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ exited with status %d%@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Time Machine snapshots are unavailable",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "tmutil is not available on this Mac.",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 315
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not list Time Machine snapshots",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "tmutil is not available on this Mac.",
+        "location": {
+          "startingColumn": 112,
+          "startingLine": 125
+        }
+      },
+      {
+        "comment": "",
+        "key": "At login",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 165
+        }
+      },
+      {
+        "comment": "",
+        "key": "Keep alive",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "Conditional keep alive",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "Every %lld seconds",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 175
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scheduled",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Watches paths",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 181
+        }
+      },
+      {
+        "comment": "",
+        "key": "Watches folders",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 184
+        }
+      },
+      {
+        "comment": "",
+        "key": "Network state",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 187
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not read %@",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 268
+        }
+      },
+      {
+        "comment": "",
+        "key": "Could not inspect %@",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 285
+        }
+      }
+    ]
+  },
+  "version": 1
+}

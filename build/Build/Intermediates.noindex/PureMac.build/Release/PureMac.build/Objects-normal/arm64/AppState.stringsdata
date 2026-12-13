@@ -1,0 +1,64 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/ViewModels/AppState.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Scheduled scan found %@.",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 1136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scheduled cleanup needs attention. Review the results in PureMac.",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 1142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scheduled cleanup finished. Review the results in PureMac.",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 1144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selection changed. Review this item again.",
+        "location": {
+          "startingColumn": 78,
+          "startingLine": 964
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld item(s) need Full Disk Access to remove. Tap Grant Access to fix in one step.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 1062
+        }
+      },
+      {
+        "comment": "",
+        "key": " and %lld more",
+        "location": {
+          "startingColumn": 80,
+          "startingLine": 1067
+        }
+      },
+      {
+        "comment": "",
+        "key": "Couldn't remove %@%@. They may be in use or protected by macOS.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 1069
+        }
+      }
+    ]
+  },
+  "version": 1
+}

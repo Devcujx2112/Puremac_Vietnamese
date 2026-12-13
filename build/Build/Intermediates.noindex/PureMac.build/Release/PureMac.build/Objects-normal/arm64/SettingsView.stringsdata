@@ -1,0 +1,536 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Settings/SettingsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Version %@",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Build %@",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Appearance",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "Full Disk Access",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "Language",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "Startup",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "App Scanning",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "System Monitor",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 217
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sound",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "Animate interface transitions",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Appearance",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Animate interface transitions",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 143
+        }
+      },
+      {
+        "comment": "",
+        "key": "Check access",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": "Set up",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Restart PureMac to apply the selected language.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Language",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "Relaunch Now",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 183
+        }
+      },
+      {
+        "comment": "",
+        "key": "Launch PureMac at login",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "Approval required",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Login Items Settings",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 194
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search sensitivity",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 203
+        }
+      },
+      {
+        "comment": "",
+        "key": "Live CPU, memory, and disk meters in the menu bar. PureMac keeps running in the background while this is on.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "Show system monitor in menu bar",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "Play sound effects",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 225
+        }
+      },
+      {
+        "comment": "",
+        "key": "File Discovery",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 324
+        }
+      },
+      {
+        "comment": "",
+        "key": "Large Files",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 328
+        }
+      },
+      {
+        "comment": "",
+        "key": "Excluded Folders",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 342
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cleanup Exclusions",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 371
+        }
+      },
+      {
+        "comment": "",
+        "key": "Orphan Finder",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skip hidden files during scan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 325
+        }
+      },
+      {
+        "comment": "",
+        "key": "Minimum size: %lld MB",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 330
+        }
+      },
+      {
+        "comment": "",
+        "key": "Files older than: %lld months",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 336
+        }
+      },
+      {
+        "comment": "",
+        "key": "Files inside these folders are skipped from the Large & Old Files scan (Downloads, Documents, Desktop).",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 344
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Folder…",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 368
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove from exclusions",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 364
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add Folder…",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 426
+        }
+      },
+      {
+        "comment": "",
+        "key": "Excluded paths and folders containing them stay out of manual and scheduled cleanup. Right-click a cleanup result to exclude it.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 372
+        }
+      },
+      {
+        "comment": "",
+        "key": "No excluded paths",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 376
+        }
+      },
+      {
+        "comment": "",
+        "key": "Remove",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ignored files won't appear in future orphan scans.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ignored orphans: %lld",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 398
+        }
+      },
+      {
+        "comment": "",
+        "key": "Forget Ignored",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 401
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enable scheduled scanning",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 451
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan interval",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 458
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notify on completion",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 477
+        }
+      },
+      {
+        "comment": "",
+        "key": "Auto-clean after scan",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 470
+        }
+      },
+      {
+        "comment": "",
+        "key": "Auto-clean can permanently remove files when eligible items reach %@. Trash stays for manual review.",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 471
+        }
+      },
+      {
+        "comment": "",
+        "key": "Allow notifications",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 533
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Notification Settings",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 546
+        }
+      },
+      {
+        "comment": "",
+        "key": "Automatic Scanning",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 483
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scheduled scans run while PureMac is open. An unfinished review waits for you.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 485
+        }
+      },
+      {
+        "comment": "",
+        "key": "In progress",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 493
+        }
+      },
+      {
+        "comment": "",
+        "key": "Waiting for the current operation or review",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 496
+        }
+      },
+      {
+        "comment": "",
+        "key": "Next run",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 502
+        }
+      },
+      {
+        "comment": "",
+        "key": "Never",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 511
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last completed scan",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 514
+        }
+      },
+      {
+        "comment": "",
+        "key": "Updates",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 590
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 574
+        }
+      },
+      {
+        "comment": "",
+        "key": "Version %@",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 578
+        }
+      },
+      {
+        "comment": "",
+        "key": "Free, open-source macOS app manager.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 583
+        }
+      },
+      {
+        "comment": "",
+        "key": "GitHub Repository",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 595
+        }
+      },
+      {
+        "comment": "",
+        "key": "Report an Issue",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 596
+        }
+      },
+      {
+        "comment": "",
+        "key": "MIT License",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 600
+        }
+      }
+    ]
+  },
+  "version": 1
+}

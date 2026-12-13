@@ -1,0 +1,496 @@
+{
+  "source": "/Users/devcujx/PureMac/PureMac/Views/Tools/DuplicateFinderView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld files",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 174
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved to Trash",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "The operation was cancelled.",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Moved to Trash",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 185
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld files totaling %@ were moved. Every protected copy remains in place.",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing was moved",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Some files were not moved",
+        "location": {
+          "startingColumn": 108,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Duplicate Finder",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move selected duplicates to Trash?",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 244
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 247
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld files totaling %@ will be moved to Trash. The protected copy in every group stays in place.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 249
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 255
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stops scanning without changing any files",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 280
+        }
+      },
+      {
+        "comment": "",
+        "key": "Opens a folder picker",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 289
+        }
+      },
+      {
+        "comment": "",
+        "key": "Duplicate Finder",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 263
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose a folder to check for duplicate files",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 638
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan Folder",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 639
+        }
+      },
+      {
+        "comment": "",
+        "key": "PureMac reads the selected folder and does not change anything during a scan.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 640
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Folder",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 285
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan Another Folder",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 285
+        }
+      },
+      {
+        "comment": "",
+        "key": "Find copies that are exactly the same",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 319
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose a folder. PureMac compares file sizes and SHA-256 content hashes. Nothing is selected or removed automatically.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 320
+        }
+      },
+      {
+        "comment": "",
+        "key": "Looking through files",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verifying possible matches",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ files inspected",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 606
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ of %@ candidates · %@ verified",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 608
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan could not finish",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 351
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try Again",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 355
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inspected %@ files in %@. %@",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 367
+        }
+      },
+      {
+        "comment": "",
+        "key": "No exact duplicates found",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 365
+        }
+      },
+      {
+        "comment": "",
+        "key": "Scan Again",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 371
+        }
+      },
+      {
+        "comment": "",
+        "key": "Every eligible file was checked.",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 654
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld unsafe or unavailable items were skipped.",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 655
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ reviewable",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 381
+        }
+      },
+      {
+        "comment": "",
+        "key": "Duplicate groups",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 383
+        }
+      },
+      {
+        "comment": "",
+        "key": "Matching files",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 385
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rescan",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 391
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld exact copies · %@ each",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 441
+        }
+      },
+      {
+        "comment": "",
+        "key": "Collapse duplicate group",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 439
+        }
+      },
+      {
+        "comment": "",
+        "key": "Expand duplicate group",
+        "location": {
+          "startingColumn": 106,
+          "startingLine": 439
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear",
+        "location": {
+          "startingColumn": 59,
+          "startingLine": 445
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select copies",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 445
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected copy",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 461
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 463
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 468
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal %@ in Finder",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 516
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal in Finder",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 517
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protected copy",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 494
+        }
+      },
+      {
+        "comment": "",
+        "key": "Keep This Copy",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 498
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reveal skipped item in Finder",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 548
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped items",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 557
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld unsafe or unavailable items were not scanned",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 559
+        }
+      },
+      {
+        "comment": "",
+        "key": "Select All Copies",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 580
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear Selection",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 583
+        }
+      },
+      {
+        "comment": "",
+        "key": "Shows a confirmation before moving the selected copies",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 596
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ will move to Trash",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 573
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing selected",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 570
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld selected",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 570
+        }
+      },
+      {
+        "comment": "",
+        "key": "Move to Trash",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 592
+        }
+      }
+    ]
+  },
+  "version": 1
+}
