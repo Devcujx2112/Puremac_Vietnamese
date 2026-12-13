@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="screenshots/vi/tong-quan.png" alt="PureMac - màn hình Tổng quan" width="820">
-</p>
-
 <h1 align="center">PureMac</h1>
 
 <p align="center">
