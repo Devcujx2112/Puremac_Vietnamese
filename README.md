@@ -69,7 +69,7 @@ Yêu cầu: macOS 13.0 trở lên, Xcode (có công cụ dòng lệnh).
 
 ```bash
 brew install xcodegen
-git clone https://github.com/momenbasel/PureMac.git
+git clone https://github.com/Devcujx2112/Puremac_Vietnamese.git
 cd PureMac
 xcodegen generate
 xcodebuild -project PureMac.xcodeproj -scheme PureMac -configuration Release \
