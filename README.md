@@ -74,7 +74,7 @@ Yêu cầu: macOS 13.0 trở lên, Xcode (có công cụ dòng lệnh).
 ```bash
 brew install xcodegen
 git clone https://github.com/Devcujx2112/Puremac_Vietnamese.git
-cd PureMac
+cd PureMac_Vietnamese
 xcodegen generate
 xcodebuild -project PureMac.xcodeproj -scheme PureMac -configuration Release \
   -derivedDataPath build build CODE_SIGNING_ALLOWED=NO
